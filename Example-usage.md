@@ -1,6 +1,16 @@
 # Example usage
 This page will show you how to use Sequeltalk.
 
+## Table of contents
+
+* [ERD](#erd)
+* [Specification of a SQL structure](#specification-of-a-sql-structure)
+* [Generated row data](#generated-row-data)
+* [Relations](#relations)
+* [Generated relation data](#generated-relation-data)
+* [Custom collections](#custom-collections)
+* [Generated custom collections data](#generated-custom-collections-data)
+* [Conclusion](#conclusion)
 
 ## ERD
 

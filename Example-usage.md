@@ -8,6 +8,8 @@ Let's say we have some eshop with the following MySQL database:
 
 ![MySQL ERD](https://i.ibb.co/TWRGyFd/ERD.jpg)
 
+> You can find the MySQL script for this DB [here](https://gist.github.com/tumi-soft/19ec40c05895eaadb54556002eba1fc1).
+
 ***
 
 ## Specification of a SQL structure

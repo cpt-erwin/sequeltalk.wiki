@@ -405,19 +405,19 @@ $invoices->printCollection();
 "-------------- User collection --------------"
 
 Users := Set new.
-Users add: u1; add: u2; add: u3; add: u4; add: u5; add: u6; add: u7; add: u8; add: u9; add: u10; add: u11; add: u12; add: u13; add: u14; add: u15; add: u16; add: u17; add: u18; add: u19; add: u20.
+Users add: u1; add: u2; add: u3; add: u4; add: u5.
 
 
 "-------------- Product collection --------------"
 
 Products := Set new.
-Products add: p1; add: p2; add: p3; add: p4; add: p5; add: p6; add: p7; add: p8; add: p9; add: p10; add: p11; add: p12; add: p13; add: p14; add: p15; add: p16; add: p17; add: p18; add: p19; add: p20.
+Products add: p1; add: p2; add: p3; add: p4; add: p5.
 
 
 "-------------- Coupon collection --------------"
 
 Coupons := Set new.
-Coupons add: c1; add: c2; add: c3; add: c4; add: c5; add: c6; add: c7; add: c8; add: c9; add: c10; add: c11; add: c12; add: c13; add: c14; add: c15; add: c16; add: c17; add: c18; add: c19; add: c20.
+Coupons add: c1; add: c2; add: c3; add: c4; add: c5.
 
 
 "-------------- Order collection --------------"
@@ -429,13 +429,13 @@ Orders add: o1; add: o2; add: o3; add: o4; add: o5; add: o6; add: o7; add: o8; a
 "-------------- OrderItem collection --------------"
 
 OrderItems := Set new.
-OrderItems add: oi1; add: oi2; add: oi3; add: oi4; add: oi5; add: oi6; add: oi7; add: oi8; add: oi9; add: oi10; add: oi11; add: oi12; add: oi13; add: oi14; add: oi15; add: oi16; add: oi17; add: oi18; add: oi19; add: oi20.
+OrderItems add: oi1; add: oi2; add: oi3; add: oi4; add: oi5; add: oi6; add: oi7; add: oi8; add: oi9; add: oi10; add: oi11; add: oi12; add: oi13; add: oi14; add: oi15; add: oi16; add: oi17; add: oi18; add: oi19; add: oi20; add: oi21; add: oi22.
 
 
 "-------------- Invoice collection --------------"
 
 Invoices := Set new.
-Invoices add: i1; add: i2; add: i3; add: i4; add: i5; add: i6; add: i7; add: i8; add: i9; add: i10; add: i11; add: i12; add: i13; add: i14; add: i15; add: i16; add: i17; add: i18; add: i19; add: i20.
+Invoices add: i1; add: i2; add: i3; add: i4; add: i5; add: i6; add: i7; add: i8; add: i9; add: i10; add: i11; add: i12; add: i13; add: i14; add: i15; add: i16; add: i17; add: i18; add: i19.
 ```
 
 ***
